@@ -1,0 +1,44 @@
+/* Cookie Consent & RODO — admin.css */
+.wcc-settings-wrap { max-width: 760px; }
+
+.wcc-settings-wrap h1 { display: flex; align-items: center; gap: 8px; }
+
+.wcc-section-title {
+	font-size: 13px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: .05em;
+	color: #64748b;
+	margin: 28px 0 4px;
+	padding-bottom: 6px;
+	border-bottom: 1px solid #e2e8f0;
+}
+
+.wcc-color-row td { vertical-align: middle; }
+
+.wcc-preview-bar {
+	margin-top: 24px;
+	padding: 16px 20px;
+	border-radius: 8px;
+	background: #f8fafc;
+	border: 1px solid #e2e8f0;
+}
+
+.wcc-preview-label {
+	font-size: 11px;
+	text-transform: uppercase;
+	letter-spacing: .05em;
+	color: #94a3b8;
+	margin-bottom: 10px;
+}
+
+.wcc-preview-btn {
+	display: inline-block;
+	padding: 8px 16px;
+	border-radius: 6px;
+	font-size: 13px;
+	font-weight: 600;
+	margin-right: 8px;
+	background: var(--wcc-preview-primary, #2563eb);
+	color: #fff;
+}

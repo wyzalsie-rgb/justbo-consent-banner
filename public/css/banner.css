@@ -1,0 +1,310 @@
+/* Cookie Consent & RODO — banner.css (CookieYes-inspired) */
+:root {
+	--wcc-primary: #1863dc;
+	--wcc-bg: #ffffff;
+	--wcc-text: #111827;
+	--wcc-radius: 16px;
+	--wcc-border: #e5e7eb;
+	--wcc-muted: #6b7280;
+	--wcc-shadow: 0 8px 32px rgba(0,0,0,.14), 0 1px 4px rgba(0,0,0,.06);
+	--wcc-transition: .3s cubic-bezier(.4,0,.2,1);
+}
+
+/* ── Wrapper ─────────────────────────────────────────── */
+#wcc-banner {
+	position: fixed;
+	z-index: 99999;
+	font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+	font-size: 14px;
+	line-height: 1.55;
+	color: var(--wcc-text);
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity var(--wcc-transition), transform var(--wcc-transition);
+}
+
+#wcc-banner.wcc-visible  { opacity: 1; pointer-events: all; }
+#wcc-banner.wcc-hidden   { opacity: 0; pointer-events: none; }
+
+/* ── Card (bottom-right, like CookieYes default) ─────── */
+#wcc-banner.wcc-bar-bottom {
+	bottom: 24px;
+	right: 24px;
+	left: auto;
+	transform: translateY(16px);
+}
+#wcc-banner.wcc-bar-bottom.wcc-visible { transform: translateY(0); }
+#wcc-banner.wcc-bar-bottom.wcc-hidden  { transform: translateY(16px); }
+
+#wcc-banner.wcc-bar-bottom .wcc-inner {
+	background: var(--wcc-bg);
+	border: 1px solid var(--wcc-border);
+	border-radius: var(--wcc-radius);
+	box-shadow: var(--wcc-shadow);
+	width: 380px;
+	max-width: calc(100vw - 32px);
+	padding: 0;
+	overflow: hidden;
+}
+
+/* ── Modal (center overlay) ──────────────────────────── */
+#wcc-banner.wcc-modal-center {
+	inset: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: rgba(17,24,39,.5);
+	transform: none;
+}
+#wcc-banner.wcc-modal-center.wcc-hidden { transform: none; }
+
+#wcc-banner.wcc-modal-center .wcc-inner {
+	background: var(--wcc-bg);
+	border-radius: var(--wcc-radius);
+	box-shadow: var(--wcc-shadow);
+	width: 440px;
+	max-width: calc(100vw - 32px);
+	max-height: 90vh;
+	overflow-y: auto;
+	padding: 0;
+	animation: wccModalIn var(--wcc-transition) both;
+}
+
+@keyframes wccModalIn {
+	from { transform: scale(.96) translateY(8px); opacity: 0; }
+	to   { transform: scale(1)   translateY(0);   opacity: 1; }
+}
+
+/* ── Header ──────────────────────────────────────────── */
+.wcc-header {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 20px 20px 0;
+}
+
+.wcc-icon {
+	width: 28px;
+	height: 28px;
+	flex-shrink: 0;
+	color: var(--wcc-primary);
+}
+
+.wcc-title {
+	font-size: 15px;
+	font-weight: 700;
+	margin: 0;
+	color: var(--wcc-text);
+	line-height: 1.3;
+}
+
+/* ── Body ────────────────────────────────────────────── */
+.wcc-body {
+	padding: 12px 20px 16px;
+}
+
+.wcc-desc {
+	margin: 0 0 10px;
+	color: var(--wcc-muted);
+	font-size: 13px;line-height: 1.2;
+}
+
+.wcc-privacy-link {
+	font-size: 12px;
+	color: var(--wcc-primary);
+	text-decoration: none;
+}
+.wcc-privacy-link:hover { text-decoration: underline; }
+
+/* ── Customize panel ─────────────────────────────────── */
+#wcc-customize-panel {
+	margin-top: 14px;
+	border-top: 1px solid var(--wcc-border);
+	padding-top: 14px;
+}
+
+.wcc-category {
+	display: flex;
+	align-items: flex-start;
+	gap: 12px;
+	padding: 10px 0;
+	border-bottom: 1px solid var(--wcc-border);
+}
+.wcc-category:last-of-type { border-bottom: none; }
+
+.wcc-category-text { flex: 1; cursor: pointer; }
+
+.wcc-category-title {
+	display: block;
+	font-weight: 600;
+	font-size: 13px;
+	color: var(--wcc-text);
+	margin-bottom: 2px;
+}
+
+.wcc-category-desc {
+	font-size: 11px;
+	color: var(--wcc-muted);
+	line-height: 1.4;
+}
+
+/* tgl-light toggle switch (10015.io style) */
+.wcc-tgl {
+	position: absolute !important;
+	opacity: 0 !important;
+	width: 0 !important;
+	height: 0 !important;
+	pointer-events: none !important;
+	margin: 0 !important;
+}
+
+.wcc-tgl, .wcc-tgl *, .wcc-tgl *::after, .wcc-tgl *::before,
+.wcc-tgl + .wcc-tgl-btn { box-sizing: border-box; }
+
+.wcc-tgl + .wcc-tgl-btn {
+	outline: 0;
+	display: block;
+	width: 52px;
+	height: 28px;
+	position: relative;
+	cursor: pointer;
+	user-select: none;
+	flex-shrink: 0;
+}
+
+.wcc-tgl + .wcc-tgl-btn::after,
+.wcc-tgl + .wcc-tgl-btn::before {
+	position: relative;
+	display: block;
+	content: "";
+	width: 50%;
+	height: 100%;
+}
+
+.wcc-tgl + .wcc-tgl-btn::after  { left: 0; }
+.wcc-tgl + .wcc-tgl-btn::before { display: none; }
+
+.wcc-tgl:checked + .wcc-tgl-btn::after { left: 50%; }
+
+.wcc-tgl + .wcc-tgl-btn {
+	background: #e5e7eb;
+	border-radius: 28px;
+	padding: 3px;
+	transition: background .4s ease;
+}
+
+.wcc-tgl + .wcc-tgl-btn::after {
+	border-radius: 50%;
+	background: #fff;
+	box-shadow: 0 1px 4px rgba(0,0,0,.25);
+	transition: left .2s ease;
+}
+
+.wcc-tgl:checked + .wcc-tgl-btn { background: var(--wcc-primary); }
+
+.wcc-tgl:disabled + .wcc-tgl-btn { opacity: .45; cursor: not-allowed; }
+
+/* ── Footer / actions ────────────────────────────────── */
+.wcc-footer {
+	padding: 0 20px 20px;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.wcc-btn-save {
+	width: 100%;
+	background: var(--wcc-primary);
+	color: #fff;
+	border: none;
+	border-radius: calc(var(--wcc-radius) * .6);
+	padding: 10px;
+	font-size: 13px;
+	font-weight: 600;
+	cursor: pointer;
+	margin-top: 14px;
+	transition: filter .15s;
+}
+.wcc-btn-save:hover { filter: brightness(1.1); }
+
+.wcc-actions {
+	display: flex;
+	gap: 8px;
+}
+
+.wcc-btn {
+	flex: 1;
+	border-radius: calc(var(--wcc-radius) * .6);
+	cursor: pointer;
+	font-size: 13px;
+	font-weight: 600;
+	padding: 2rem;
+	transition: filter .15s, background .15s;
+	border: none;
+	white-space: nowrap;
+	text-align: center;
+}
+
+.wcc-btn-accept {
+	background: var(--wcc-primary);
+	color: #fff;
+}
+.wcc-btn-accept:hover { filter: brightness(1.1); }
+
+.wcc-btn-reject {
+	background: #f3f4f6;
+	color: var(--wcc-text);
+}
+.wcc-btn-reject:hover { background: #e5e7eb; }
+
+.wcc-btn-customize {
+	flex: none;
+	background: transparent;
+	color: var(--wcc-muted);
+	font-size: 12px;
+	font-weight: 500;
+	text-align: center;
+	padding: 4px 0;
+	text-decoration: underline;
+	text-underline-offset: 2px;
+}
+.wcc-btn-customize:hover { color: var(--wcc-primary); }
+
+/* ── Google compliance badge ─────────────────────────── */
+.wcc-compliance {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 5px;
+	margin: 4px 0 0;
+	font-size: 10px;
+	color: var(--wcc-muted);
+	opacity: .7;
+}
+
+.wcc-compliance svg {
+	color: #16a34a;
+	flex-shrink: 0;
+}
+
+/* ── Divider before actions ──────────────────────────── */
+.wcc-divider {
+	height: 1px;
+	background: transparent;
+	margin: 0 20px;
+}
+
+/* ── Mobile ──────────────────────────────────────────── */
+@media (max-width: 480px) {
+	#wcc-banner.wcc-bar-bottom {
+		bottom: 0; right: 0; left: 0;
+	}
+	#wcc-banner.wcc-bar-bottom .wcc-inner {
+		width: 100%;
+		border-radius: var(--wcc-radius) var(--wcc-radius) 0 0;
+		border-bottom: none;
+	}
+	#wcc-banner.wcc-bar-bottom.wcc-hidden { transform: translateY(100%); }
+	#wcc-banner.wcc-bar-bottom            { transform: translateY(100%); }
+	#wcc-banner.wcc-bar-bottom.wcc-visible{ transform: translateY(0); }
+}

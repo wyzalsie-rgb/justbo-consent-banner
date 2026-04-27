@@ -1,0 +1,144 @@
+# JustCookie Consent — Polish translation
+# Copyright (C) 2024 Justbo
+# This file is distributed under the same license as the plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: JustCookie Consent 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/wyzalsie/wp-cookie-consent/issues\n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"PO-Revision-Date: 2024-01-01 00:00+0000\n"
+"Last-Translator: Justbo <wyzalsie@gmail.com>\n"
+"Language-Team: Polish\n"
+"Language: pl_PL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n==1 ? 0 : (n%10>=2 && n%10<=4) && (n%100<12 || n%100>14) ? 1 : n!=1 && (n%10>=0 && n%10<=1) || (n%10>=5 && n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
+"X-Generator: manual\n"
+"X-Domain: wp-cookie-consent\n"
+
+msgid "Używamy plików cookie"
+msgstr "Używamy plików cookie"
+
+msgid "Ta strona korzysta z plików cookie, aby zapewnić najlepsze doświadczenia. Możesz zaakceptować wszystkie lub dostosować swoje preferencje."
+msgstr "Ta strona korzysta z plików cookie, aby zapewnić najlepsze doświadczenia. Możesz zaakceptować wszystkie lub dostosować swoje preferencje."
+
+msgid "Zaakceptuj wszystko"
+msgstr "Zaakceptuj wszystko"
+
+msgid "Odrzuć"
+msgstr "Odrzuć"
+
+msgid "Dostosuj"
+msgstr "Dostosuj"
+
+msgid "Zapisz ustawienia"
+msgstr "Zapisz ustawienia"
+
+msgid "Polityka prywatności"
+msgstr "Polityka prywatności"
+
+msgid "Ustawienia plików cookie"
+msgstr "Ustawienia plików cookie"
+
+msgid "Niezbędne"
+msgstr "Niezbędne"
+
+msgid "Wymagane do działania strony. Zawsze aktywne."
+msgstr "Wymagane do działania strony. Zawsze aktywne."
+
+msgid "Analityczne"
+msgstr "Analityczne"
+
+msgid "Google Analytics — pomaga nam zrozumieć, jak użytkownicy korzystają z witryny."
+msgstr "Google Analytics — pomaga nam zrozumieć, jak użytkownicy korzystają z witryny."
+
+msgid "Reklamowe"
+msgstr "Reklamowe"
+
+msgid "Google Ads, remarketing — personalizacja reklam i mierzenie skuteczności kampanii."
+msgstr "Google Ads, remarketing — personalizacja reklam i mierzenie skuteczności kampanii."
+
+msgid "JustCookie Consent"
+msgstr "JustCookie Consent"
+
+msgid "JustCookie Consent — Ustawienia"
+msgstr "JustCookie Consent — Ustawienia"
+
+msgid "Wygląd banera"
+msgstr "Wygląd banera"
+
+msgid "Układ"
+msgstr "Układ"
+
+msgid "Pasek dolny"
+msgstr "Pasek dolny"
+
+msgid "Modal centralny"
+msgstr "Modal centralny"
+
+msgid "Kolor główny"
+msgstr "Kolor główny"
+
+msgid "Tło banera"
+msgstr "Tło banera"
+
+msgid "Kolor tekstu"
+msgstr "Kolor tekstu"
+
+msgid "Zaokrąglenie rogów (px)"
+msgstr "Zaokrąglenie rogów (px)"
+
+msgid "Podgląd przycisku"
+msgstr "Podgląd przycisku"
+
+msgid "Teksty banera"
+msgstr "Teksty banera"
+
+msgid "Tytuł"
+msgstr "Tytuł"
+
+msgid "Opis"
+msgstr "Opis"
+
+msgid "Przycisk: Zaakceptuj"
+msgstr "Przycisk: Zaakceptuj"
+
+msgid "Przycisk: Odrzuć"
+msgstr "Przycisk: Odrzuć"
+
+msgid "Przycisk: Dostosuj"
+msgstr "Przycisk: Dostosuj"
+
+msgid "Przycisk: Zapisz"
+msgstr "Przycisk: Zapisz"
+
+msgid "Linki"
+msgstr "Linki"
+
+msgid "URL polityki prywatności"
+msgstr "URL polityki prywatności"
+
+msgid "Etykieta linku"
+msgstr "Etykieta linku"
+
+msgid "Google"
+msgstr "Google"
+
+msgid "Google Tag Manager ID"
+msgstr "Google Tag Manager ID"
+
+msgid "Opcjonalne — wtyczka automatycznie wstrzyknie snippet GTM za Ciebie."
+msgstr "Opcjonalne — wtyczka automatycznie wstrzyknie snippet GTM za Ciebie."
+
+msgid "Ważność zgody (dni)"
+msgstr "Ważność zgody (dni)"
+
+msgid "Ta wtyczka jest bezpłatna i zawsze taka pozostanie. Jeśli Ci pomogła — postaw mi kawę!"
+msgstr "Ta wtyczka jest bezpłatna i zawsze taka pozostanie. Jeśli Ci pomogła — postaw mi kawę!"
+
+msgid "Postaw kawę ☕"
+msgstr "Postaw kawę ☕"
+
+msgid "Zamknij"
+msgstr "Zamknij"
